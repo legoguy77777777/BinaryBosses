@@ -1,15 +1,29 @@
 [gd_scene format=3 uid="uid://c6mslj6sob3ry"]
 
 [ext_resource type="Script" uid="uid://dmaqfheyoj4l3" path="res://Main_menu.gd" id="1_m625n"]
+[ext_resource type="Shader" uid="uid://cpfsapd0wb8oy" path="res://Main_Menu.gdshader" id="2_gtid3"]
+[ext_resource type="Texture2D" uid="uid://d21nvat3e3p7w" path="res://Sprites/IMG_1752.png" id="3_dnfjo"]
 
-[node name="Main menu" type="Node2D" unique_id=2076098109]
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mwscl"]
+shader = ExtResource("2_gtid3")
+shader_parameter/speed = 0.05
+
+[node name="Start menu" type="Node2D" unique_id=2076098109]
 script = ExtResource("1_m625n")
 
 [node name="Button manager" type="Control" parent="." unique_id=845618121]
 layout_mode = 3
 anchors_preset = 0
-offset_right = 2000.0
-offset_bottom = 1996.0
+offset_right = 1448.0
+offset_bottom = 1382.0
+
+[node name="TextureRect" type="TextureRect" parent="Button manager" unique_id=1548940052]
+texture_repeat = 2
+material = SubResource("ShaderMaterial_mwscl")
+layout_mode = 0
+offset_right = 1437.0
+offset_bottom = 1397.0
+texture = ExtResource("3_dnfjo")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="Button manager" unique_id=669106470]
 layout_mode = 1
@@ -18,10 +32,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -611.5
-offset_top = -495.5
-offset_right = 611.5
-offset_bottom = 495.5
+offset_left = -346.75
+offset_top = -357.75
+offset_right = 346.75
+offset_bottom = 357.75
 grow_horizontal = 2
 grow_vertical = 2
 
