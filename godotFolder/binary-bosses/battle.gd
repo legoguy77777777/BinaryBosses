@@ -201,7 +201,7 @@ func move_checker(player_move, enemy_move):
 			set_health($EnemyContatiner/EnemyHealthBar, current_enemy_health, State.enemy_max_health)
 			current_player_health = max(0, current_player_health - State.enemy_damage - floori(State.player_magic/2))
 			set_health($PlayerContatiner/HBoxContainer/PlayerHealthBar, current_player_health, State.player_max_health)
-			display_battle_text("You try to use magic, but Timmy slashs you. You take " + str(State.enemy_damage + floori(State.player_magic/2) + " damage and Timmy takes " + str(floori(State.player_magic/2)) + " damage."))
+			display_battle_text("You try to use magic, but Timmy slashs you. You take " + str(State.enemy_damage + floori(State.player_magic/2)) + " damage and Timmy takes " + str(floori(State.player_magic/2)) + " damage.")
 			await(textbox_closed)
 			past_round_results.append("computer")
 		
